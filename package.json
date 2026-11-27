@@ -3,8 +3,8 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "vite", "preview": "vite preview" },
+  "scripts": { "dev": "vite", "build": "vite", "preview": "vite preview", "deploy": "wrangler deploy", "preview:worker": "wrangler preview" },
   "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest" },
-  "devDependencies": {}
+  "devDependencies": { "wrangler": "latest" }
 }
 
