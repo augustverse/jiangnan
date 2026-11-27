@@ -1,0 +1,2 @@
+import { Home, CalendarDays, Map, Utensils, Landmark, Bus, Hotel, WalletCards, CheckSquare, NotebookPen } from 'lucide-react';
+export const nav=[['home','首页',Home],['itinerary','每日行程',CalendarDays],['destinations','城市介绍',Map],['food','美食攻略',Utensils],['attractions','景点攻略',Landmark],['transport','交通指南',Bus],['hotels','酒店信息',Hotel],['budget','门票预算',WalletCards],['checklist','出行清单',CheckSquare],['notes','旅行记录',NotebookPen]];

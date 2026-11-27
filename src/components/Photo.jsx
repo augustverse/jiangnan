@@ -1,0 +1,1 @@
+export default function Photo({src,alt}) { return <img src={src} alt={alt} loading="lazy" onError={e=>{e.currentTarget.style.display='none';e.currentTarget.nextElementSibling.style.display='grid'}}/><div className="photo-fallback">江南漫游</div> }
